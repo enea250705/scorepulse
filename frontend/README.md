@@ -1,50 +1,141 @@
-# Welcome to your Expo app 👋
+# ScorePulse ⚽
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile-first live sports scores app built with React Native and Expo.
 
-## Get started
+## Overview
 
-1. Install dependencies
+ScorePulse is a comprehensive sports application that provides real-time match data, statistics, and personalized alerts. Built with modern React Native technologies and designed for mobile-first experiences.
 
+## Features
+
+### ✅ Implemented (Phase 1)
+- **Live Matches Feed**: Real-time sports scores with auto-refresh
+- **5 Tab Navigation**: Live, Fixtures, Favorites, Tables, Alerts
+- **Match Details**: Comprehensive match information with timeline and stats
+- **Teams & Standings**: League tables with team statistics
+- **Favorites System**: Track favorite teams and players
+- **Alert System**: Customizable notifications for match events
+- **Search**: Global search across teams, players, and matches
+- **Settings**: Theme, language, and notification preferences
+- **Dark Theme**: Professional dark UI design
+- **Cross-platform**: Works on iOS, Android, and Web
+- **Offline Support**: Basic offline handling with cache
+- **Mock Data**: Realistic football data for development
+
+### 🔄 Coming Next (Phase 2)
+- **Pulse Mode**: Live intensity visualization
+- **Offline Catch-up Replay**: Missed events playback
+- **Push Notifications**: Real-time alerts
+- **Real API Integration**: Sports data providers
+- **Advanced Stats**: xG, heat maps, player ratings
+- **Multiple Sports**: Basketball, tennis, etc.
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18+
+- Yarn or npm
+- Expo CLI
+
+### Installation
+
+1. **Install dependencies:**
    ```bash
-   npm install
+   yarn install
    ```
 
-2. Start the app
-
+2. **Start the development server:**
    ```bash
-   npx expo start
+   yarn start
    ```
 
-In the output, you'll find options to open the app in a
+3. **Run on devices:**
+   - **Web**: Open the Metro bundler URL
+   - **Mobile**: Scan QR code with Expo Go app
+   - **iOS**: `yarn ios` (requires Xcode)
+   - **Android**: `yarn android` (requires Android Studio)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Tech Stack
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **Framework**: React Native with Expo SDK 53
+- **Navigation**: Expo Router (file-based routing)
+- **State Management**: Zustand with persistence
+- **Data Fetching**: TanStack React Query
+- **Storage**: AsyncStorage for cross-platform persistence
+- **Styling**: Custom design system with TypeScript
+- **Performance**: FlashList for optimized lists
+- **Internationalization**: React i18next (EN/IT)
 
-## Get a fresh project
+## Project Structure
 
-When you're ready, run:
+```
+src/
+├── components/          # Reusable UI components
+├── features/           # Feature-specific screens
+├── data/               # Data layer & API adapters
+├── state/              # Global state (Zustand)
+├── design/             # Design system (colors, theme)
+├── providers/          # React context providers
+└── utils/             # Utility functions
 
-```bash
-npm run reset-project
+app/                    # Expo Router screens
+├── (tabs)/            # Tab navigation
+├── match/             # Match details
+└── modals/            # Modal screens
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Data Architecture
 
-## Learn more
+### MockAdapter (Current)
+Uses comprehensive mock data with realistic football information:
+- Live matches with real-time updates
+- Teams from major European leagues
+- Player statistics and ratings
+- Match events and timeline
 
-To learn more about developing your project with Expo, look at the following resources:
+### Swapping to Real APIs
+To integrate real sports data providers:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+1. Create new adapter in `src/data/adapters/`
+2. Implement the `DataAdapter` interface
+3. Update the adapter factory in `src/data/adapters/index.ts`
 
-## Join the community
+Example:
+```typescript
+// Easy to swap later
+import { SportmonksAdapter } from './SportmonksAdapter';
+const apiAdapter = new SportmonksAdapter();
+setDataAdapter(apiAdapter);
+```
 
-Join our community of developers creating universal apps.
+## Key Features
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- **Real-time Updates**: Auto-refresh every 10-15 seconds
+- **Favorites**: Persistent tracking of teams and players
+- **Search**: Global search with debounced results
+- **Responsive**: Mobile-first with 44px+ touch targets
+- **Offline Ready**: Caching and offline detection
+- **Type Safe**: Full TypeScript coverage
+
+## Testing
+
+```bash
+# Unit tests (scaffold ready)
+yarn test
+
+# Manual testing checklist:
+# 1. Navigate all tabs
+# 2. Search functionality
+# 3. Match details
+# 4. Favorites system
+# 5. Settings changes
+```
+
+## Roadmap
+
+**Phase 2**: Real API integration, push notifications, Pulse Mode
+**Phase 3**: Multiple sports, advanced stats, social features
+
+---
+
+**ScorePulse** - Your ultimate sports companion ⚡
