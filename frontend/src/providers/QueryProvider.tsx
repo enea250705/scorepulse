@@ -1,25 +1,5 @@
 import React from 'react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client';
-import { createSyncStoragePersister } from '@tanstack/react-query-persist-client';
-import { MMKV } from 'react-native-mmkv';
-
-const storage = new MMKV();
-
-// Create persister for offline support
-const persister = createSyncStoragePersister({
-  storage: {
-    getItem: (key: string) => {
-      return storage.getString(key) || null;
-    },
-    setItem: (key: string, value: string) => {
-      storage.set(key, value);
-    },
-    removeItem: (key: string) => {
-      storage.delete(key);
-    },
-  },
-});
 
 // Create query client with optimized settings for live sports data
 const queryClient = new QueryClient({
@@ -55,15 +35,8 @@ interface QueryProviderProps {
 
 export function QueryProvider({ children }: QueryProviderProps) {
   return (
-    <PersistQueryClientProvider
-      client={queryClient}
-      persistOptions={{
-        persister,
-        maxAge: 24 * 60 * 60 * 1000, // 24 hours
-        buster: '1.0.0', // Increase to invalidate cache
-      }}
-    >
+    <QueryClientProvider client={queryClient}>
       {children}
-    </PersistQueryClientProvider>
+    </QueryClientProvider>
   );
 }
