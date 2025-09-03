@@ -1,0 +1,82 @@
+{
+  "common": {
+    "live": "Live",
+    "fixtures": "Partite",
+    "favorites": "Preferiti",
+    "standings": "Classifiche",
+    "alerts": "Avvisi",
+    "loading": "Caricamento...",
+    "error": "Errore",
+    "retry": "Riprova",
+    "cancel": "Annulla",
+    "save": "Salva",
+    "close": "Chiudi",
+    "search": "Cerca",
+    "settings": "Impostazioni"
+  },
+  "match": {
+    "kickoff": "Calcio d'inizio",
+    "fullTime": "Tempo pieno",
+    "halfTime": "Primo tempo",
+    "minute": "min",
+    "goals": "Gol",
+    "assists": "Assist",
+    "yellowCards": "Cartellini gialli",
+    "redCards": "Cartellini rossi",
+    "possession": "Possesso",
+    "shots": "Tiri",
+    "shotsOnTarget": "Tiri in porta",
+    "corners": "Calci d'angolo",
+    "fouls": "Falli",
+    "offsides": "Fuorigioco",
+    "timeline": "Timeline",
+    "stats": "Statistiche",
+    "lineups": "Formazioni",
+    "h2h": "Scontri diretti",
+    "odds": "Quote"
+  },
+  "events": {
+    "goal": "Gol",
+    "yellow": "Cartellino giallo",
+    "red": "Cartellino rosso",
+    "sub_in": "Sostituzione",
+    "sub_out": "Sostituito",
+    "var": "VAR",
+    "corner": "Calcio d'angolo",
+    "offside": "Fuorigioco",
+    "foul": "Fallo"
+  },
+  "standings": {
+    "position": "Pos",
+    "team": "Squadra",
+    "played": "G",
+    "won": "V",
+    "draw": "P",
+    "lost": "S",
+    "goalsFor": "GF",
+    "goalsAgainst": "GS",
+    "goalDifference": "DR",
+    "points": "Pti",
+    "form": "Forma"
+  },
+  "alerts": {
+    "globalAlerts": "Avvisi Globali",
+    "playerRules": "Avvisi Giocatori",
+    "teamRules": "Avvisi Squadre",
+    "createRule": "Crea Regola",
+    "notifyWhen": "Avvisami quando:",
+    "scores": "segna un gol",
+    "yellowCard": "riceve un cartellino giallo",
+    "redCard": "riceve un cartellino rosso",
+    "substituted": "viene sostituito",
+    "transfer": "notizie di trasferimento",
+    "marketValue": "cambia valore di mercato",
+    "rumors": "voci e notizie"
+  },
+  "offline": {
+    "title": "Sei offline",
+    "message": "Ti aggiorneremo quando tornerai online",
+    "catchUpReplay": "Replay di recupero",
+    "missedEvents": "Mentre eri via: {{events}}"
+  }
+}

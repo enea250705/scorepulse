@@ -1,0 +1,82 @@
+{
+  "common": {
+    "live": "Live",
+    "fixtures": "Fixtures",
+    "favorites": "Favorites",
+    "standings": "Tables",
+    "alerts": "Alerts",
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close",
+    "search": "Search",
+    "settings": "Settings"
+  },
+  "match": {
+    "kickoff": "Kick off",
+    "fullTime": "Full time",
+    "halfTime": "Half time",
+    "minute": "min",
+    "goals": "Goals",
+    "assists": "Assists",
+    "yellowCards": "Yellow cards",
+    "redCards": "Red cards",
+    "possession": "Possession",
+    "shots": "Shots",
+    "shotsOnTarget": "Shots on target",
+    "corners": "Corners",
+    "fouls": "Fouls",
+    "offsides": "Offsides",
+    "timeline": "Timeline",
+    "stats": "Stats",
+    "lineups": "Lineups",
+    "h2h": "Head to Head",
+    "odds": "Odds"
+  },
+  "events": {
+    "goal": "Goal",
+    "yellow": "Yellow card",
+    "red": "Red card",
+    "sub_in": "Substitution in",
+    "sub_out": "Substitution out",
+    "var": "VAR",
+    "corner": "Corner",
+    "offside": "Offside",
+    "foul": "Foul"
+  },
+  "standings": {
+    "position": "Pos",
+    "team": "Team",
+    "played": "P",
+    "won": "W",
+    "draw": "D",
+    "lost": "L",
+    "goalsFor": "GF",
+    "goalsAgainst": "GA",
+    "goalDifference": "GD",
+    "points": "Pts",
+    "form": "Form"
+  },
+  "alerts": {
+    "globalAlerts": "Global Alerts",
+    "playerRules": "Player Alerts",
+    "teamRules": "Team Alerts",
+    "createRule": "Create Alert Rule",
+    "notifyWhen": "Notify me when:",
+    "scores": "scores a goal",
+    "yellowCard": "gets a yellow card",
+    "redCard": "gets a red card",
+    "substituted": "is substituted",
+    "transfer": "transfer news",
+    "marketValue": "market value changes",
+    "rumors": "rumors and news"
+  },
+  "offline": {
+    "title": "You're offline",
+    "message": "We'll catch you up when you're back online",
+    "catchUpReplay": "Catch-up Replay",
+    "missedEvents": "While you were away: {{events}}"
+  }
+}
