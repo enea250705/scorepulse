@@ -58,7 +58,7 @@ export function QueryProvider({ children }: QueryProviderProps) {
     <PersistQueryClientProvider
       client={queryClient}
       persistOptions={{
-        persister: asyncStoragePersister,
+        persister,
         maxAge: 24 * 60 * 60 * 1000, // 24 hours
         buster: '1.0.0', // Increase to invalidate cache
       }}
